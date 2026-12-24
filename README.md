@@ -132,7 +132,7 @@ This project is an experimental offline classification pipeline, not a productio
 **Daksh Malhotra**
 
 - GitHub: [idakshmalhotra](https://github.com/idakshmalhotra)
-- Portfolio: [dakshmalhotra.dev](https://dakshmalhotra.dev)
+- Portfolio: [dakshmalhotra.dev](https://dakshmalhotra.in)
 
 ## Acknowledgements
 
